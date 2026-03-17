@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Creative Specialist | Resume</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --accent-color: #6c63ff;
+            --text-color: #333;
+            --bg-color: #f8f9fa;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Noto Sans KR', sans-serif; 
+            line-height: 1.6; 
+            color: var(--text-color); 
+            background-color: var(--bg-color);
+            scroll-behavior: smooth;
+        }
+
+        /* Layout */
+        .container { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+        section { padding: 80px 0; border-bottom: 1px solid #eee; }
+
+        /* Header & Hero */
+        header {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+        }
+        .hero-tag { 
+            font-family: 'Poppins', sans-serif;
+            color: var(--accent-color);
+            font-weight: 600;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+            display: block;
+        }
+        h1 { font-size: 3rem; margin-bottom: 20px; color: var(--primary-color); word-break: keep-all; }
+        .hero-desc { font-size: 1.2rem; color: #666; max-width: 600px; }
+
+        /* Navigation */
+        nav {
+            position: fixed; top: 0; width: 100%; background: rgba(255,255,255,0.9);
+            backdrop-filter: blur(10px); z-index: 1000; padding: 15px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        nav .container { display: flex; justify-content: center; gap: 30px; }
+        nav a { text-decoration: none; color: var(--primary-color); font-weight: 700; font-size: 0.9rem; }
+
+        /* Typography & Components */
+        h2 { font-size: 2rem; margin-bottom: 40px; text-align: center; position: relative; }
+        h2::after { content: ''; display: block; width: 40px; height: 4px; background: var(--accent-color); margin: 10px auto; }
+        
+        .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+        .card { background: white; padding: 30px; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
+
+        /* Specific Sections */
+        .intro-text { font-size: 1.1rem; line-height: 1.8; color: #444; }
+        .intro-text b { color: var(--accent-color); }
+
+        .skills-tag { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 15px; }
+        .tag { background: #eef2ff; color: var(--accent-color); padding: 5px 15px; border-radius: 20px; font-size: 0.85rem; font-weight: 600; }
+
+        .exp-item { margin-bottom: 30px; padding-left: 20px; border-left: 2px solid var(--accent-color); }
+        .exp-title { font-weight: 700; font-size: 1.2rem; margin-bottom: 5px; }
+        .exp-date { font-size: 0.9rem; color: #888; margin-bottom: 10px; }
+
+        .cert-list { list-style: none; display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
+        .cert-item { background: var(--primary-color); color: white; padding: 10px 20px; border-radius: 5px; font-size: 0.9rem; }
+
+        footer { padding: 50px 0; text-align: center; background: var(--primary-color); color: white; }
+
+        /* Animation */
+        .reveal { opacity: 0; transform: translateY(30px); transition: all 0.8s ease-out; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 2.2rem; }
+            section { padding: 60px 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="container">
+            <a href="#about">ABOUT</a>
+            <a href="#skills">SKILLS</a>
+            <a href="#experience">EXPERIENCE</a>
+            <a href="#contact">CONTACT</a>
+        </div>
+    </nav>
+
+    <header id="home">
+        <div class="container reveal">
+            <span class="hero-tag">MULTI-POTENTIALITE</span>
+            <h1>끊임없이 도전하며 성장하는<br>핵심 인재입니다.</h1>
+            <p class="hero-desc">"언어의 벽을 허물고, 시청각 콘텐츠로 가치의 본질을 전달합니다."</p>
+        </div>
+    </header>
+
+    <section id="about" class="container reveal">
+        <h2>About Me</h2>
+        <div class="intro-text">
+            <p style="margin-bottom: 20px;">
+                <b>열정으로 미래를 설계하다.</b> 단순한 업무 수행을 넘어 문제의 본질을 파고들어 혁신적인 솔루션을 제시하는 과정을 즐깁니다. 
+                데이터와 정보를 전략적으로 활용하여 조직의 성장에 실질적인 기여를 하는 것이 저의 목표입니다.
+            </p>
+            <div class="card-grid">
+                <div class="card">
+                    <h3>분석적 사고</h3>
+                    <p>복잡한 수치와 정보를 일목요연하게 정리하여 전략적 인사이트를 도출합니다.</p>
+                </div>
+                <div class="card">
+                    <h3>효과적 소통</h3>
+                    <p>객관적 근거를 바탕으로 대중과 조직을 설득하는 강력한 커뮤니케이션 역량을 보유하고 있습니다.</p>
+                </div>
+                <div class="card">
+                    <h3>조화로운 협업</h3>
+                    <p>끈기와 친화력을 바탕으로 동료들과 협력하며 최선의 합의점을 찾아냅니다.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="container reveal">
+        <h2>Key Skills</h2>
+        <div class="card-grid">
+            <div class="card">
+                <h3>Language</h3>
+                <div class="skills-tag">
+                    <span class="tag">한국어</span><span class="tag">영어</span><span class="tag">일본어</span>
+                    <span class="tag">비즈니스 통번역</span><span class="tag">글로벌 커뮤니케이션</span>
+                </div>
+            </div>
+            <div class="card">
+                <h3>Media Production</h3>
+                <div class="skills-tag">
+                    <span class="tag">영상 기획/촬영</span><span class="tag">Premiere Pro</span>
+                    <span class="tag">After Effects</span><span class="tag">다국어 자막</span>
+                </div>
+            </div>
+            <div class="card">
+                <h3>Music & Creative</h3>
+                <div class="skills-tag">
+                    <span class="tag">작사/작곡/편곡</span><span class="tag">사운드 디렉팅</span>
+                    <span class="tag">극본 작성</span><span class="tag">심리 상담 및 코칭</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="container reveal">
+        <h2>Experience & Projects</h2>
+        <div class="exp-item">
+            <div class="exp-title">전문 통번역 및 글로벌 행사 수행</div>
+            <p>무역업체 및 학술기관 국제 컨퍼런스 한·영·일 3개국어 상호 통역 수행</p>
+        </div>
+        <div class="exp-item">
+            <div class="exp-title">학술 논문 및 공공 문서 번역</div>
+            <p>기술 및 학술 분야 문서의 국문/영문/일문 번역본 제작 및 감수</p>
+        </div>
+        <div class="exp-item">
+            <div class="exp-title">공공기관 콘텐츠 기획 및 홍보 제작</div>
+            <p>홍보영상 기획 단계부터 촬영, 편집, 다국어 자막 작업까지 전 과정 리드</p>
+        </div>
+        <div class="exp-item">
+            <div class="exp-title">창의적 콘텐츠 제작 (극본 및 음악)</div>
+            <p>연극 대본 작성 및 프로젝트 맞춤형 음악 작사/작곡 수행</p>
+        </div>
+    </section>
+
+    <section id="contact" class="container reveal">
+        <h2>Certifications</h2>
+        <ul class="cert-list">
+            <li class="cert-item">TOEIC 955</li>
+            <li class="cert-item">TOEFL iBT 102</li>
+            <li class="cert-item">JLPT N1</li>
+        </ul>
+        <div style="text-align: center; margin-top: 50px;">
+            <p>함께 성장할 기회를 기다립니다.</p>
+            <p style="font-size: 1.5rem; font-weight: 700; margin-top: 10px; color: var(--accent-color);">hana@zkim.me</p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Zion Kim. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Scroll Reveal Animation
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                var elementVisible = 150;
+                if (elementTop < windowHeight - elementVisible) {
+                    reveals[i].classList.add("active");
+                }
+            }
+        }
+
+        window.addEventListener("scroll", reveal);
+        // To check the scroll position on page load
+        reveal();
+    </script>
+</body>
+</html>
